@@ -6,6 +6,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 import android.view.WindowInsetsController;
+import android.widget.EditText;
 import android.widget.Toast;
 import android.widget.ViewFlipper;
 import androidx.core.view.ViewCompat;
@@ -19,6 +20,10 @@ public class Welcome_Activity extends AppCompatActivity {
 
     CardView userCard, driverCard;
     ViewFlipper viewFlipper;
+
+    // NEW: AI chat box on the welcome screen
+    EditText etWelcomeAiMessage;
+    View btnWelcomeAiSend;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -83,5 +88,32 @@ public class Welcome_Activity extends AppCompatActivity {
                 startActivity(new Intent(this, Driver_Login_Activity.class));
             }
         });
+
+        // ------------------------------------------------------------
+        // NEW: AI chat box -> opens the full chat screen
+        // The input here works like a search bar: tapping it (or Send)
+        // opens ChatBot_Activity, where the keyboard and replies fit properly.
+        // ------------------------------------------------------------
+        etWelcomeAiMessage = findViewById(R.id.etWelcomeAiMessage);
+        btnWelcomeAiSend = findViewById(R.id.btnWelcomeAiSend);
+
+        etWelcomeAiMessage.setFocusable(false);
+        etWelcomeAiMessage.setFocusableInTouchMode(false);
+        etWelcomeAiMessage.setCursorVisible(false);
+
+        etWelcomeAiMessage.setOnClickListener(v -> openChat());
+        btnWelcomeAiSend.setOnClickListener(v -> openChat());
+    }
+
+    private void openChat() {
+        Intent intent = new Intent(this, ChatBot_Activity.class);
+
+        String typed = etWelcomeAiMessage.getText().toString().trim();
+        if (!typed.isEmpty()) {
+            intent.putExtra(ChatBot_Activity.EXTRA_INITIAL_MESSAGE, typed);
+            etWelcomeAiMessage.setText("");
+        }
+
+        startActivity(intent);
     }
 }

@@ -1,0 +1,21 @@
+﻿# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/caches/
+.idea/assetWizardSettings.xml
+
+# Local configuration
+local.properties
+
+# Build outputs
+app/release/
+
+# Java heap dumps
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db

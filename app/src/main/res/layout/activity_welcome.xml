@@ -295,8 +295,6 @@
         app:strokeColor="#DCEBFF"
 
         app:layout_constraintTop_toBottomOf="@id/userCard"
-        app:layout_constraintBottom_toTopOf="@id/footerCard"
-        app:layout_constraintVertical_bias="0"
 
         app:layout_constraintStart_toStartOf="@id/startGuide"
         app:layout_constraintEnd_toEndOf="@id/endGuide">
@@ -398,6 +396,87 @@
     </com.google.android.material.card.MaterialCardView>
 
     <!-- ===================================================== -->
+    <!-- AI CHAT BOX — Welcome Page Only                       -->
+    <!-- Now OUTSIDE driverCard, sits just above the footer    -->
+    <!-- ===================================================== -->
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/aiWelcomeChatBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="3dp"
+        app:strokeColor="#DCEBFF"
+        app:strokeWidth="1dp"
+        app:layout_constraintTop_toBottomOf="@id/driverCard"
+        app:layout_constraintBottom_toTopOf="@id/footerCard"
+        app:layout_constraintVertical_bias="1"
+        app:layout_constraintStart_toStartOf="@id/startGuide"
+        app:layout_constraintEnd_toEndOf="@id/endGuide">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💬 Ask GaadiiPakdo AI"
+                android:textColor="#0C1B57"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="How can I help you with your ride?"
+                android:textColor="#607D8B"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etWelcomeAiMessage"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/card_ripple"
+                    android:hint="Type your question..."
+                    android:inputType="textCapSentences"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="8dp"
+                    android:singleLine="true"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnWelcomeAiSend"
+                    android:layout_width="wrap_content"
+                    android:layout_height="46dp"
+                    android:layout_marginStart="8dp"
+                    android:minWidth="0dp"
+                    android:text="Send"
+                    android:textAllCaps="false"
+                    app:cornerRadius="12dp"
+                    app:backgroundTint="#2563FF" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- ===================================================== -->
     <!-- FOOTER STARTS HERE -->
     <!-- Continue with Part 3 -->
     <!-- ===================================================== -->
@@ -449,7 +528,7 @@
                 </FrameLayout>
 
                 <LinearLayout
-                    android:layout_width="wrap_content"
+                    android:layout_width="26dp"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="12dp"
                     android:orientation="vertical">
@@ -460,14 +539,14 @@
                         android:text="Safe"
                         android:textColor="#0C1B57"
                         android:textSize="10sp"
-                        android:textStyle="bold"/>
+                        android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Your Safety&#10;Is Our Priority"
                         android:textColor="#50607D"
-                        android:textSize="5sp"/>
+                        android:textSize="5sp" />
 
                 </LinearLayout>
 

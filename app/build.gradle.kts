@@ -57,6 +57,9 @@ dependencies {
     implementation("androidx.cardview:cardview:1.0.0")
     implementation("androidx.preference:preference:1.2.1")
 
+    // NEW: chat message list
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+
 
 
 
@@ -83,8 +86,8 @@ dependencies {
     // Firebase
     // =========================
 
-    // Firebase BoM
-    implementation(platform("com.google.firebase:firebase-bom:34.11.0"))
+    // Firebase BoM (CHANGED: 34.11.0 -> 34.17.0)
+    implementation(platform("com.google.firebase:firebase-bom:34.17.0"))
 
     // Firebase Authentication
     implementation("com.google.firebase:firebase-auth")
@@ -94,6 +97,16 @@ dependencies {
 
     // Firebase Analytics
     implementation("com.google.firebase:firebase-analytics")
+
+    // NEW: Firebase AI Logic (Gemini) for the chatbot
+    implementation("com.google.firebase:firebase-ai")
+
+    // NEW: App Check (protects the AI endpoint from misuse)
+    implementation("com.google.firebase:firebase-appcheck-debug")
+    implementation("com.google.firebase:firebase-appcheck-playintegrity")
+
+    // NEW: ListenableFuture support, required by the Java AI API
+    implementation("com.google.guava:guava:31.0.1-android")
 
     // =========================
     // Testing
