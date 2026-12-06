@@ -182,8 +182,17 @@ GAADIIPAKDO aims to make local transportation more accessible through technology
 # 🤖 GaadiiPakdo AI – Intelligent Chatbot
 
 <p align="center">
-  <img src="YOUR_GITHUB_CHATBOT_HOME_SCREEN_IMAGE_URL" width="300" alt="GaadiiPakdo AI Home Screen"/>
-  <img src="YOUR_GITHUB_CHATBOT_CONVERSATION_IMAGE_URL" width="300" alt="GaadiiPakdo AI Chat Interface"/>
+  <img
+    width="300"
+    src="https://github.com/user-attachments/assets/d1a0c278-3ce7-40b5-be58-394382914f60"
+    alt="GaadiiPakdo AI Home Screen"
+  />
+
+  <img
+    width="300"
+    src="https://github.com/user-attachments/assets/473f67a3-77fe-40ea-bc6b-e04b76fd3692"
+    alt="GaadiiPakdo AI Chat Interface"
+  />
 </p>
 
 <p align="center">
