@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=800&color=1E90FF&center=true&vCenter=true&width=900&lines=Real-Time+Transport+Tracking;Live+GPS+Synchronization;AI-Powered+Chatbot+Integration;Role-Based+Passenger+%26+Driver+Application;Firebase+Realtime+Database;Built+Using+Java+%26+Android+SDK" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=800&color=1E90FF&center=true&vCenter=true&width=900&lines=Real-Time+Transport+Tracking;Live+GPS+Synchronization;AI-Powered+Chatbot+Integration;Role-Based+Passenger+%26+Driver+Application;Firebase+Realtime+Database;Built+Using+Java+%26+Android+SDK" 
 </p>
 
 ---
@@ -574,15 +574,14 @@ Firebase Realtime Database
 ## 🤖 GaadiiPakdo AI Chatbot
 
 <p align="center">
-  <img width="300" src="YOUR_GITHUB_CHATBOT_HOME_SCREEN_IMAGE_URL" alt="GaadiiPakdo AI Integration"/>
-  <img width="300" src="YOUR_GITHUB_CHATBOT_CONVERSATION_IMAGE_URL" alt="GaadiiPakdo AI Conversation"/>
+  <img width="300" src="https://github.com/user-attachments/assets/d1a0c278-3ce7-40b5-be58-394382914f60" alt="GaadiiPakdo AI Integration"/>
+  
+  <img width="300" src="https://github.com/user-attachments/assets/473f67a3-77fe-40ea-bc6b-e04b76fd3692" alt="GaadiiPakdo AI Chat Interface"/>
 </p>
 
 <p align="center">
   <b>AI Chatbot Integration</b> • <b>Conversational Assistant</b>
 </p>
-
-*Replace the two placeholder image URLs with the uploaded GitHub screenshot URLs.*
 
 ---
 
