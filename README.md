@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <img width="1536" alt="GAADIIPAKDO Project Poster" src="https://github.com/user-attachments/assets/9570064e-41e4-4b46-9785-c49fb1c4b3d3" />
+  <img width="1536" alt="GAADIIPAKDO Project Poster" src="https://github.com/user-attachments/assets/0dcd9c4a-fca9-4578-aeba-9ac0dc7edc23" />
+ />
 </p>
 
 <p align="center">
